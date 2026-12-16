@@ -9,7 +9,7 @@ explain the complete implementation independently.
 
 | AI tool | Where it was used |
 |---|---|
-| Muse (Meta) | Researching real datasets and their documentation; writing and debugging the Python code (`src/`, `app.py`); writing the README, this declaration, the Loom script and the plain-English explanation; checking the finished dashboard runs |
+| Muse (Meta) | Researching real datasets and their documentation; writing and debugging the Python code (`src/`, `app.py`); writing the README, this declaration and the plain-English explanation; checking the finished dashboard runs |
 | (none other) | No other AI tool was used for code, data or writing |
 
 ## What the AI did
@@ -20,7 +20,7 @@ explain the complete implementation independently.
 - Drafted the preprocessing, training, evaluation, GIS and dashboard
   code from the Implementation Guide's reference code, adapted to the
   real dataset actually obtained.
-- Drafted the EDA notebook, charts, README and Loom script.
+- Drafted the EDA notebook, charts and README.
 
 ## What the AI did NOT do (student's own work / responsibility)
 
@@ -31,7 +31,7 @@ explain the complete implementation independently.
 - Model results are the real test-set results from running the code on
   this data — see `data/processed/metrics.json` and `RESULTS.md`.
 - The student ran the full pipeline, checked the outputs, tested the
-  dashboard, and will record the Loom video himself, explaining the
+  dashboard, and can explain the
   project in his own words.
 
 ## Understanding statement
