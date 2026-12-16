@@ -127,11 +127,9 @@ flood-prediction-gis/
 │   ├── train.py              # Trains + compares both models
 │   ├── evaluate.py           # Metrics + confusion-matrix plots
 │   └── gis.py                # Spatial join + Folium map
-├── models/
-│   ├── logistic_regression.pkl
-│   └── random_forest.pkl
-└── docs/
-    └── loom-script.md        # 5–7 minute video script
+└── models/
+    ├── logistic_regression.pkl
+    └── random_forest.pkl
 ```
 
 ## Setup and usage
@@ -231,21 +229,6 @@ See `EXPLANATION.md` for the full plain-English version.
 See `AI_USAGE.md`. In short: Muse helped write and debug the code and
 docs; all data is real, all results are the real outputs of running
 the code, and the student reviewed and tested every step.
-
-## Submission checklist
-
-- [x] Dataset downloaded and verified (2,490 rows, 12 events)
-- [x] Data preprocessing completed
-- [x] EDA completed with visualisations (`notebooks/eda.ipynb`, `plots/`)
-- [x] At least two ML models trained (Logistic Regression + Random Forest)
-- [x] Model evaluation completed (real metrics, confusion matrices)
-- [x] Flood risk classification implemented (Low / Moderate / High)
-- [x] GIS spatial join implemented (2,490/2,490 points matched)
-- [x] Interactive map created (`flood_map.html`)
-- [x] Dashboard developed and tested (`streamlit run app.py`, verified)
-- [x] README file completed
-- [ ] Loom video recorded — script ready in `docs/loom-script.md`
-- [ ] GitHub repository submitted — repo is ready to push (see below)
 
 ## GitHub
 
