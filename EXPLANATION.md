@@ -1,7 +1,6 @@
 # Explaining this project — in plain, simple English
 
-Read this before you record the Loom video or answer questions about
-the project. Everything here is true about the code in this repo.
+Read this before you answer questions about the project. Everything here is true about the code in this repo.
 
 ## The project in 3 lines
 
