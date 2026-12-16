@@ -86,5 +86,3 @@ Run on 15 Dec 2026 on the build machine (Python 3.12, venv in
 ## Still to do (for Juno)
 
 1. Create the GitHub repo and push (commands in README).
-2. Record the 5–7 minute Loom video using `docs/loom-script.md`.
-3. Submit the GitHub link + Loom link before **Thu 17 Dec, 3 PM IST**.
