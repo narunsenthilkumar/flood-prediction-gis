@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Streamlit / notebooks
+.streamlit/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Large raw downloads are documented in data/raw/SOURCES.md;
+# the built sample file is small and IS committed.
+data/raw/cache/
+data/raw/rivers/
